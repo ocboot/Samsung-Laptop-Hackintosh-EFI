@@ -1,0 +1,70 @@
+{
+  "repo": "Samsung-Laptop-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "Intel",
+  "device_type": "Laptop",
+  "display_name": "Samsung Laptop",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for Samsung Laptop (7 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "laptop",
+    "intel",
+    "samsung"
+  ],
+  "models": [
+    {
+      "rel": "笔记本/Intel/Samsung/Samsung Galaxy Book Flex 15 (NT950QCG)",
+      "slug": "samsung-galaxy-book-flex-15-nt950qcg-efi",
+      "title_en": "Samsung Galaxy Book Flex 15 NT950QCG",
+      "folder": "Samsung-Galaxy-Book-Flex-15-NT950QCG",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Samsung/Samsung Galaxy Book Flex Alpha 15 (NT750QCJ)",
+      "slug": "samsung-galaxy-book-flex-alpha-15-nt750qcj-efi",
+      "title_en": "Samsung Galaxy Book Flex Alpha 15 NT750QCJ",
+      "folder": "Samsung-Galaxy-Book-Flex-Alpha-15-NT750QCJ",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Samsung/Samsung Galaxy Book Ion 13 (NP930XCJ)",
+      "slug": "samsung-galaxy-book-ion-13-np930xcj-efi",
+      "title_en": "Samsung Galaxy Book Ion 13 NP930XCJ",
+      "folder": "Samsung-Galaxy-Book-Ion-13-NP930XCJ",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Samsung/Samsung Notebook 3 15 (NP350XAA)",
+      "slug": "samsung-notebook-3-15-np350xaa-efi",
+      "title_en": "Samsung Notebook 3 15 NP350XAA",
+      "folder": "Samsung-Notebook-3-15-NP350XAA",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Samsung/Samsung Notebook 9 Pro 13 2017 (NP940X3M)",
+      "slug": "samsung-notebook-9-pro-13-2017-np940x3m-efi",
+      "title_en": "Samsung Notebook 9 Pro 13 2017 NP940X3M",
+      "folder": "Samsung-Notebook-9-Pro-13-2017-NP940X3M",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Samsung/Samsung Notebook 9 Pro 13 2019 (NP930MBE)",
+      "slug": "samsung-notebook-9-pro-13-2019-np930mbe-efi",
+      "title_en": "Samsung Notebook 9 Pro 13 2019 NP930MBE",
+      "folder": "Samsung-Notebook-9-Pro-13-2019-NP930MBE",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Samsung/Samsung Series 9 (NP900X3C-NP900X4D)",
+      "slug": "samsung-series-9-np900x3c-np900x4d-efi",
+      "title_en": "Samsung Series 9 NP900X3C-NP900X4D",
+      "folder": "Samsung-Series-9-NP900X3C-NP900X4D",
+      "version": "1.0.8"
+    }
+  ]
+}
