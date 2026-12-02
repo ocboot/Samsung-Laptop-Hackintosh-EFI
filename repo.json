@@ -4,7 +4,7 @@
   "platform": "Intel",
   "device_type": "Laptop",
   "display_name": "Samsung Laptop",
-  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for Samsung Laptop (7 models) — https://ocboot.com",
+  "description": "OpenCore EFI configurations for Samsung Laptop Hackintosh.",
   "topics": [
     "hackintosh",
     "opencore",
