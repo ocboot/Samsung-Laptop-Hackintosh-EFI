@@ -17,13 +17,13 @@
 
 ## Supported Models
 
-- **Samsung Galaxy Book Flex 15 NT950QCG** — [EFI Download](https://github.com/ocboot/Samsung-Laptop-Hackintosh-EFI/releases/download/latest/Samsung-Galaxy-Book-Flex-15-NT950QCG-EFI.7z) · [Details](https://ocboot.com/samsung-galaxy-book-flex-15-nt950qcg-efi/)
-- **Samsung Galaxy Book Flex Alpha 15 NT750QCJ** — [EFI Download](https://github.com/ocboot/Samsung-Laptop-Hackintosh-EFI/releases/download/latest/Samsung-Galaxy-Book-Flex-Alpha-15-NT750QCJ-EFI.7z) · [Details](https://ocboot.com/samsung-galaxy-book-flex-alpha-15-nt750qcj-efi/)
-- **Samsung Galaxy Book Ion 13 NP930XCJ** — [EFI Download](https://github.com/ocboot/Samsung-Laptop-Hackintosh-EFI/releases/download/latest/Samsung-Galaxy-Book-Ion-13-NP930XCJ-EFI.7z) · [Details](https://ocboot.com/samsung-galaxy-book-ion-13-np930xcj-efi/)
-- **Samsung Notebook 3 15 NP350XAA** — [EFI Download](https://github.com/ocboot/Samsung-Laptop-Hackintosh-EFI/releases/download/latest/Samsung-Notebook-3-15-NP350XAA-EFI.7z) · [Details](https://ocboot.com/samsung-notebook-3-15-np350xaa-efi/)
-- **Samsung Notebook 9 Pro 13 2017 NP940X3M** — [EFI Download](https://github.com/ocboot/Samsung-Laptop-Hackintosh-EFI/releases/download/latest/Samsung-Notebook-9-Pro-13-2017-NP940X3M-EFI.7z) · [Details](https://ocboot.com/samsung-notebook-9-pro-13-2017-np940x3m-efi/)
-- **Samsung Notebook 9 Pro 13 2019 NP930MBE** — [EFI Download](https://github.com/ocboot/Samsung-Laptop-Hackintosh-EFI/releases/download/latest/Samsung-Notebook-9-Pro-13-2019-NP930MBE-EFI.7z) · [Details](https://ocboot.com/samsung-notebook-9-pro-13-2019-np930mbe-efi/)
-- **Samsung Series 9 NP900X3C-NP900X4D** — [EFI Download](https://github.com/ocboot/Samsung-Laptop-Hackintosh-EFI/releases/download/latest/Samsung-Series-9-NP900X3C-NP900X4D-EFI.7z) · [Details](https://ocboot.com/samsung-series-9-np900x3c-np900x4d-efi/)
+- **Samsung Galaxy Book Flex 15 NT950QCG** — [EFI Download](https://github.com/ocboot/Samsung-Laptop-Hackintosh-EFI/releases/download/latest/Samsung-Galaxy-Book-Flex-15-NT950QCG-EFI.7z) · [Details](https://ocboot.com/samsung-galaxy-book-flex-15-nt950qcg-hackintosh-efi/)
+- **Samsung Galaxy Book Flex Alpha 15 NT750QCJ** — [EFI Download](https://github.com/ocboot/Samsung-Laptop-Hackintosh-EFI/releases/download/latest/Samsung-Galaxy-Book-Flex-Alpha-15-NT750QCJ-EFI.7z) · [Details](https://ocboot.com/samsung-galaxy-book-flex-alpha-15-nt750qcj-hackintosh-efi/)
+- **Samsung Galaxy Book Ion 13 NP930XCJ** — [EFI Download](https://github.com/ocboot/Samsung-Laptop-Hackintosh-EFI/releases/download/latest/Samsung-Galaxy-Book-Ion-13-NP930XCJ-EFI.7z) · [Details](https://ocboot.com/samsung-galaxy-book-ion-13-np930xcj-hackintosh-efi/)
+- **Samsung Notebook 3 15 NP350XAA** — [EFI Download](https://github.com/ocboot/Samsung-Laptop-Hackintosh-EFI/releases/download/latest/Samsung-Notebook-3-15-NP350XAA-EFI.7z) · [Details](https://ocboot.com/samsung-notebook-3-15-np350xaa-hackintosh-efi/)
+- **Samsung Notebook 9 Pro 13 2017 NP940X3M** — [EFI Download](https://github.com/ocboot/Samsung-Laptop-Hackintosh-EFI/releases/download/latest/Samsung-Notebook-9-Pro-13-2017-NP940X3M-EFI.7z) · [Details](https://ocboot.com/samsung-notebook-9-pro-13-2017-np940x3m-hackintosh-efi/)
+- **Samsung Notebook 9 Pro 13 2019 NP930MBE** — [EFI Download](https://github.com/ocboot/Samsung-Laptop-Hackintosh-EFI/releases/download/latest/Samsung-Notebook-9-Pro-13-2019-NP930MBE-EFI.7z) · [Details](https://ocboot.com/samsung-notebook-9-pro-13-2019-np930mbe-hackintosh-efi/)
+- **Samsung Series 9 NP900X3C-NP900X4D** — [EFI Download](https://github.com/ocboot/Samsung-Laptop-Hackintosh-EFI/releases/download/latest/Samsung-Series-9-NP900X3C-NP900X4D-EFI.7z) · [Details](https://ocboot.com/samsung-series-9-np900x3c-np900x4d-hackintosh-efi/)
 
 ## Installation Guide
 
